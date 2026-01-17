@@ -1,0 +1,22 @@
+{
+  "name": "netlify",
+  "version": "1.0.0",
+  "description": "Deploy to Netlify and manage DNS records",
+  "keywords": ["netlify", "dns", "deploy", "cdn"],
+  "author": "Joshua Riley",
+  "license": "MIT",
+  "clawdhub": {
+    "slug": "netlify",
+    "category": "devops",
+    "requires": {
+      "bins": ["curl", "jq"]
+    },
+    "env": ["NETLIFY_AUTH_TOKEN"]
+  },
+  "scripts": {
+    "netlify": "./scripts/netlify.sh",
+    "netlify-config": "./scripts/netlify-config.sh",
+    "netlify-site": "./scripts/netlify-site.sh",
+    "netlify-dns": "./scripts/netlify-dns.sh"
+  }
+}
